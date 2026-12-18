@@ -1,0 +1,6 @@
+*.db
+*.db-journal
+*.sqbpro
+__pycache__/
+*.pyc
+.vscode/
